@@ -13,10 +13,9 @@ description: >-
 Run entire deliberation in **1 model pass** using active chat model. **NEVER spawn subagents** unless user explicitly requests external file research.
 
 ## Step 1: Minimal Context Load
-Read in parallel (skip any already in context):
-1. `OS/Context/brief.md`
-2. `Meta/Preferences.md`
-3. Active `personas/*.md` (exclude `TEMPLATE.md`)
+Read in parallel (skip missing files or any already in context):
+1. Workspace `OS/Context/brief.md` and `Meta/Preferences.md` (if present).
+2. Workspace `personas/*.md` (excluding `TEMPLATE.md`); if absent, fallback to `../../personas/*.md` adjacent to this `SKILL.md`.
 
 ## Step 2: Organic Worldview Rules (Strict)
 1. **Independent Reasoning**: Each asset evaluates user scenario in strict first person (`"If I were in your exact position..."`) purely from its own grounded expertise, priorities, and risk tolerance. Do NOT follow scripted rivalries.

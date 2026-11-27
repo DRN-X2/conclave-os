@@ -1,0 +1,13 @@
+{
+  "name": "conclave-os",
+  "displayName": "Conclave OS",
+  "version": "0.1.0",
+  "description": "Palantir-grade tactical multi-perspective decision console (Stark, Von Doom, Bonaparte, Rizal) powered by your active Antigravity chat model with low-token SITREP execution.",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/DRN-X2/conclave-os",
+  "suggestedPrompts": [
+    "/conclave Our capstone panel wants us to replace deterministic chart code with AI just because our UI looks AI-made. What is our exact move?",
+    "Open the Conclave OS tactical HUD in the side pane.",
+    "/doom How do I invert leverage when negotiating against a larger counterparty?"
+  ]
+}
